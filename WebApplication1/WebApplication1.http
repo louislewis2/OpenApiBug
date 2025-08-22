@@ -1,0 +1,21 @@
+@WebApplication1_HostAddress = https://localhost:7172
+
+POST {{WebApplication1_HostAddress}}/api/person/
+Accept: application/json
+Content-Type: application/json
+
+{
+  "name": "John Doe"
+}
+
+###
+
+POST {{WebApplication1_HostAddress}}/person/
+Accept: application/json
+Content-Type: application/json
+
+{
+  "name": "John Doe"
+}
+
+###
